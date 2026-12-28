@@ -288,6 +288,23 @@ body {
   inset: auto;
   pointer-events: none;
 }
+/* ⑪ Two butterflies */
+.room-11 {
+  overflow: hidden;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.room-11 .butterfly-home-preview {
+  position: relative;
+  flex: 0 0 auto;
+  width: 170%;
+  height: 170%;
+  min-width: 170%;
+  min-height: 170%;
+  inset: auto;
+  pointer-events: none;
+}
 
 /* ④ Log: only the title, clean and centered */
 .room-04 { overflow: hidden; }
